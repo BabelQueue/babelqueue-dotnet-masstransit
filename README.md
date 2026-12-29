@@ -4,6 +4,8 @@
 [![NuGet](https://img.shields.io/nuget/v/BabelQueue.MassTransit.svg)](https://www.nuget.org/packages/BabelQueue.MassTransit)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+BabelQueue is an open-source, broker-agnostic message standard and SDK family that lets PHP (Laravel, Symfony), Python, Go, Node.js, Java and .NET services, plus Rust in a 0.x preview, exchange queue jobs over one strict, versioned JSON envelope on brokers you already run, such as Redis, RabbitMQ or Kafka, with no PHP `serialize()` on the wire. Documentation: [babelqueue.com](https://babelqueue.com).
+
 > **Polyglot Queues, Simplified.** A [MassTransit](https://masstransit.io) adapter
 > that makes your MassTransit services produce and consume the canonical BabelQueue
 > envelope — so they exchange messages with the Laravel, Symfony, Python, Go, Node

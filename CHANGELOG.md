@@ -7,8 +7,13 @@ format is versioned separately by `meta.schema_version` (currently **1**).
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-29
+
+Metadata only: no source, behaviour, dependency or wire change (`schema_version` stays 1).
+
 ### Changed
 
+- Package description and tags, and the README opening, now use the canonical BabelQueue definition.
 - Vendored conformance suite updated to v1.13.0 (tests only; no source or wire change, `schema_version` stays 1). CI pins `BQ_CONFORMANCE_VERSION` to 1.13.0; the `fetch.sh` sha256 (`BQ_FETCH_SH_SHA256`) is unchanged, the 1.13.0 script is byte-identical.
 - CI pins the `fetch.sh` it downloads by sha256 (`BQ_FETCH_SH_SHA256`) before running it.
 
