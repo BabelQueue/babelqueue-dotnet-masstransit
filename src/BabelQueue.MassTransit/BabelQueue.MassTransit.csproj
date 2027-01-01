@@ -16,16 +16,16 @@
 
     <!-- NuGet package metadata -->
     <PackageId>BabelQueue.MassTransit</PackageId>
-    <Version>1.1.1</Version>
+    <Version>1.1.2</Version>
     <Authors>Muhammet Şafak</Authors>
     <Company>BabelQueue</Company>
-    <Description>MassTransit adapter for BabelQueue — a System.Text.Json converter, publisher and configuration so MassTransit services produce/consume the canonical BabelQueue wire envelope.</Description>
+    <Description>BabelQueue: cross-language queue jobs over one strict, versioned JSON envelope, no PHP serialize() — MassTransit adapter: a System.Text.Json converter, publisher and bus configuration.</Description>
     <PackageProjectUrl>https://babelqueue.com</PackageProjectUrl>
     <RepositoryUrl>https://github.com/BabelQueue/babelqueue-dotnet-masstransit</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageTags>babelqueue;masstransit;queue;polyglot;messaging;rabbitmq</PackageTags>
+    <PackageTags>babelqueue;queue;message-queue;polyglot;cross-language;interoperability;message-envelope;json;messaging;microservices;dotnet;masstransit;rabbitmq</PackageTags>
     <Copyright>Copyright (c) 2026 Muhammet Şafak</Copyright>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
